@@ -33,8 +33,9 @@ Two AI models could not clearly beat a simple rule.
 | [Breast Cancer Classification](https://github.com/rebiraolin/breast-cancer-diagnostic-ml) | Compares six models by the cancers they miss. A course project I led. | scikit-learn |
 | [DevPulse](https://github.com/rebiraolin/devpulse-mcp) | Reads a server error log and opens tickets for the serious problems. | Python, MCP |
 
-**Now:** my final-year project, a patient portal that explains clinic visits in
-English, Amharic and Afaan Oromo. Team of five, in the design stage.
+**Now:** my final-year project with a team of five. We are designing a portal that explains
+clinic visits to people with diabetes or high blood pressure, in English, Amharic and Afaan
+Oromo. AI writes the draft, and a clinician must approve it before the patient sees it.
 
 ## What I use
 
