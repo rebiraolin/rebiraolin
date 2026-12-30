@@ -4,12 +4,16 @@ I'm a final-year software engineering student at Addis Ababa Science and
 Technology University. I build backend software and machine learning projects,
 and the problems I care about most are the ones around me in Ethiopia.
 
-I work as an AI/ML Engineer Intern at iCog Labs and lead the Django track at
-GDG On Campus AASTU.
+I lead the Django track at GDG On Campus AASTU. In 2026 I completed two internships:
+AI and machine learning at iCog Labs, and software development at MMCY.
 
 [Portfolio](https://rebira-portfolio.vercel.app) ·
 [LinkedIn](https://www.linkedin.com/in/rebira-oli) ·
 [Email](mailto:rebiranegassa24@gmail.com)
+
+**Now:** my final-year project with a team of five. We are designing a portal that explains
+clinic visits to people with diabetes or high blood pressure, in English, Amharic and Afaan
+Oromo. AI writes the draft, and a clinician must approve it before the patient sees it.
 
 ## Did the black market see the birr's fall coming?
 
@@ -28,14 +32,8 @@ Two AI models could not clearly beat a simple rule.
 | Project | What it is | Built with |
 |---|---|---|
 | [Skill Management System](https://github.com/rebiraolin/skill-management-system) | Shows employees which skills they have and what to learn next for a target role. Built by a team of two during my internship at MMCY. [Try the demo](https://skill-management-system-zeta.vercel.app), no account needed. | React, FastAPI, PostgreSQL |
-| [Amharic News Classifier](https://github.com/rebiraolin/amharic-naive-bayes) | Sorts Amharic news into six topics. Written from scratch, 76.3% accuracy on 10,102 unseen articles. | Python, NumPy |
 | [Contrastive Learning on MNIST](https://github.com/rebiraolin/contrastive-learning-mnist) | Tests how well a network learns to see digits without labels. | PyTorch |
-| [Breast Cancer Classification](https://github.com/rebiraolin/breast-cancer-diagnostic-ml) | Compares six models by the cancers they miss. A course project I led. | scikit-learn |
-| [DevPulse](https://github.com/rebiraolin/devpulse-mcp) | Reads a server error log and opens tickets for the serious problems. | Python, MCP |
-
-**Now:** my final-year project with a team of five. We are designing a portal that explains
-clinic visits to people with diabetes or high blood pressure, in English, Amharic and Afaan
-Oromo. AI writes the draft, and a clinician must approve it before the patient sees it.
+| [Amharic News Classifier](https://github.com/rebiraolin/amharic-naive-bayes) | Sorts Amharic news into six topics. Written from scratch, 76.3% accuracy on 10,102 unseen articles. | Python, NumPy |
 
 ## What I use
 
