@@ -27,7 +27,7 @@ Two AI models could not clearly beat a simple rule.
 
 | Project | What it is | Built with |
 |---|---|---|
-| Skill Management System | Shows employees which skills they have and what to learn next for a target role. Built by a team of two during my internship at MMCY. Private code. | React, FastAPI, PostgreSQL |
+| [Skill Management System](https://github.com/rebiraolin/skill-management-system) | Shows employees which skills they have and what to learn next for a target role. Built by a team of two during my internship at MMCY. [Try the demo](https://skill-management-system-zeta.vercel.app), no account needed. | React, FastAPI, PostgreSQL |
 | [Amharic News Classifier](https://github.com/rebiraolin/amharic-naive-bayes) | Sorts Amharic news into six topics. Written from scratch, 76.3% accuracy on 10,102 unseen articles. | Python, NumPy |
 | [Contrastive Learning on MNIST](https://github.com/rebiraolin/contrastive-learning-mnist) | Tests how well a network learns to see digits without labels. | PyTorch |
 | [Breast Cancer Classification](https://github.com/rebiraolin/breast-cancer-diagnostic-ml) | Compares six models by the cancers they miss. A course project I led. | scikit-learn |
